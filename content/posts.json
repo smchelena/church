@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "slug": "christmas-celebration",
+    "title": "Christmas Celebration",
+    "date": "2026-12-25",
+    "category": "Events",
+    "excerpt": "Join us as we celebrate the birth of our Lord Jesus Christ. Everyone is welcome!",
+    "image": "images/christmas-celebration.png"
+  }
+]

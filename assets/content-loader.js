@@ -6,8 +6,8 @@ document.addEventListener("DOMContentLoaded", async () => {
     const response = await fetch("content/posts.json");
     const posts = await response.json();
 
-    if (posts.length === 0) {
-      container.innerHTML = "<p>No posts available.</p>";
+    if (!posts || posts.length === 0) {
+      container.innerHTML = "<p>No posts available at this time.</p>";
       return;
     }
 

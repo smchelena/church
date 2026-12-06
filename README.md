@@ -1,4 +1,4 @@
-# SMC Church Website
+# SMC Church Website - Helena, AR
 
 ## How to Publish New Content
 1. Upload your HTML article to the `posts/` directory (e.g., `posts/easter-mass.html`).
