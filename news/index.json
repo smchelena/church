@@ -1,0 +1,12 @@
+{
+  "posts": [
+    {
+      "slug": "2026-12-01-sample-parish-celebration",
+      "title": "Sample post: Parish cultural celebration",
+      "date": "2026-12-01",
+      "excerpt": "This is a sample post. Delete this file and its matching .png to remove it from the website.",
+      "image": "news/2026-12-01-sample-parish-celebration.png",
+      "url": "article.html?p=2026-12-01-sample-parish-celebration"
+    }
+  ]
+}
