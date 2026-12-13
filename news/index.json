@@ -1,12 +1,12 @@
 {
   "posts": [
     {
-      "slug": "2026-12-01-sample-parish-celebration",
-      "title": "Sample post: Parish cultural celebration",
-      "date": "2026-12-01",
-      "excerpt": "This is a sample post. Delete this file and its matching .png to remove it from the website.",
-      "image": "news/2026-12-01-sample-parish-celebration.png",
-      "url": "article.html?p=2026-12-01-sample-parish-celebration"
+      "slug": "2026-12-13-third-sunday-of-advent-celebration",
+      "title": "A Celebration of Faith and Christmas Joy at St. Mary’s Catholic Church",
+      "date": "2026-12-13",
+      "excerpt": "St. Mary’s welcomed the Third Sunday of Advent with Holy Mass led by Father Peter, followed by a festive Christmas dinner in the church hall.",
+      "image": "news/2026-12-13-third-sunday-of-advent-celebration.png",
+      "url": "article.html?p=2026-12-13-third-sunday-of-advent-celebration"
     }
   ]
 }
